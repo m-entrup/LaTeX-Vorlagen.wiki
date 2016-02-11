@@ -11,6 +11,8 @@ Hauptsächlich arbeite ich an einem Notebook mit Debian 8, weshalb ich dazu eine
 
 ### TeXstudio und LaTeX installieren
 
+Im Terminal lassen sich alle notwendigen Pakete mit dem folgenden Befehl installieren. Alternativ kann man natürlich die Pakete einzeln im Paket-Manager der Wahl installieren.
+
 ```Bash
 sudo apt-get install texstudio texstudio-doc texstudio-l10n texlive-full mythes-de hunspell-de-de-frami
 ```
